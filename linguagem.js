@@ -4,6 +4,6 @@ function linguagemDosGatosECachorros(animal) {
     else if (animal == 'gato')
     return 'miau'
     else
-    return 'Informe gato ou cachorro'
+    return 'Por gentileza Informe gato ou cachorro'
     }
     
